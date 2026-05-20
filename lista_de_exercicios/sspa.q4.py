@@ -19,4 +19,4 @@ nivel = ["emergência" , "urgente" , "pouco urgente" , "não urgente"]
 print("NÍVEL\t\t\t\tQUANTIDADE\t\t\tPERCENTUAL")
 
 for i in range(4):
-    print(f"{nivel[i]}\t\t\t{cont[i]}\t\t{cont[i]/quant*100:.1f}%")
+    print(f"{nivel[i]}\t\t\t\t{cont[i]}\t\t{cont[i]/quant*100:.1f}%")

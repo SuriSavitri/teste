@@ -1,8 +1,7 @@
-velocidade=1
-
+velocidade=1 # 1-> garante o loop começar
 
 while velocidade>0:
-    velocidade=int(input(f"Digite a sua velocidade em (km/h): "))
+    velocidade=int(input("Digite a sua velocidade em (km/h): "))
     if velocidade <= 0:
         break
     if velocidade <= 40:
@@ -12,5 +11,10 @@ while velocidade>0:
     else:
         print("Excesso de velocidade.")
 
-    #if + break = controle do loop
-    #if/elif/else = classificação
+    
+    
+    # if + break = controle do loop        outra forma:
+    # if/elif/else = classificação                 while True:
+    #                                                 velocidade=int(input("Digite a velocidade: ")) 
+    #                                                 if velocidade<=0:
+    #                                                     break                                                 

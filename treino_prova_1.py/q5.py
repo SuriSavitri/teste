@@ -22,14 +22,14 @@ for i in range(quant):
         situacao="Recupereção"
     else:
         situacao="Reprovado"
-        
+
 print(situacao)
-print("\n\t\Sistema Final")
-print(f"\nNomes:\t\t\t\t\tMédia:\t\t\t\Situação:")
+print("\n\tSistema Final")
+print(f"\nNome:\t\t\t\t\tMédia:\t\t\tSituação:")
 print(f"{nomes[i]}\t\t\t\t\t{media}\t\t\t{situacao}")
 
 maior_media=max(medias)
 media_geral=sum(medias)/quant
-print(f"Maior média da turma: {maior_media}")
+print(f"\nMaior média da turma: {maior_media}")
 print(f"Media geral da turma: {media_geral}")
 

@@ -30,4 +30,5 @@ cont=[0, 0, 0, 0]
 for item in saldos:
     cont[item-1] += 1
 
-print(f"{situacao[i]}\t\t{cont[i]}")
+for i in range(4):
+    print(f"{situacao[i]}\t\t{cont[i]}")

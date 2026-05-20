@@ -3,7 +3,7 @@ quant=int(input("Qual a quantidade de produtos? "))
 preco=[]
 
 for i in range (quant):
-    preco.append(int(input("Preço do produto: ")))
+    preco.append(float(input("Preço do produto: ")))
 
 menor_preco=min(preco) 
 maior_preco=max(preco)

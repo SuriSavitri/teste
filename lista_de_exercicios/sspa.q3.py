@@ -2,6 +2,7 @@ quant=int(input("Qual a quantidade de corredores? "))
 
 tempo=[]
 cont=0 
+
 for i in range(quant):
     tempo= (int(input("Tempo de cada corredor: ")))
 

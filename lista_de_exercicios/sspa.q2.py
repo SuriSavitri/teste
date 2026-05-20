@@ -8,9 +8,12 @@ for i in range(quant):
     nomes.append(nome)
     freq.append(float(input(f"Frequência de {nome}: ")))
 
+
+print("Alunos freprovados por falta: ")
 for i in range(quant):
     if freq[i] < 75:
-        print(f"Alunos freprovados por falta: {nomes[i]}")
+        print(f"{nomes[i]}")
+
 
 soma=sum(freq)
 print(f"Média da frequência dos alunos: {soma/quant:.1f}")

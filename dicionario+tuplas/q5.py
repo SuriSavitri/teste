@@ -8,11 +8,11 @@ cardapio = {
 nome= input("Digite o nome de um produto: ") #peça ao usuário o nome de um produto para remover.
 produto= cardapio.get(nome) #verificar se o nome do produto está no cardapio
 
-if produto:
+if produto: #se ele estiver, remover o produto usando pop()
     cardapio.pop(nome)
     print("Preço do produto:", produto)
-else:
+else: #se não tiver... produto não existe
     print("Produto não existe")
 
-print(cardapio)
+print(cardapio) #saida do cardapio
 

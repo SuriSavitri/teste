@@ -18,14 +18,7 @@ def divisao(n1, n2):
 
 while True:
 
-    opcao= input("\nEscolha uma operação: ")
-    print("soma")
-    print("subtração")
-    print("multiplicação")
-    print("divisão")
-    print("sair")
-
-    opcao = input("Digite a operação: ").lower()
+    opcao = input("Digite a operação: ").lower() # .lowe() - transforma o texto em letras minúsculas
 
     if opcao == "sair":
         print("Programa encerrado.")

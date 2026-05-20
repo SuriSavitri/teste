@@ -7,13 +7,13 @@ arquivo= int(input("Digite quantos arquivos você deseja registrar: "))
 for i in range(arquivo):
     tipo=int(input("Digite o tipo de arquivo: "))
     if tipo == 1:
-        print("Arquivo seguro")
+        print("Arquivo Seguro")
         seguro += 1
     elif tipo ==2:
         print("Arquivo Suspeito")
         suspeito += 1
     elif tipo == 3:
-        print("Arquivo malicioso")
+        print("Arquivo Malicioso")
         maliciosos += 1
     else:
         print("INVÁLIDO")

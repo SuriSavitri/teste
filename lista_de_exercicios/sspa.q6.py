@@ -10,7 +10,7 @@ for i in range(10):
 for nota in notas:
     if nota >= 7:
         aprovado.append(nota)
-    elif nota <= 4 and nota >= 6.9:
+    elif nota >= 4 and nota <= 6.9:
         recuperacao.append(nota)
     else:
         reprovado.append(nota)

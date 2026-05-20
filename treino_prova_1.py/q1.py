@@ -1,3 +1,5 @@
+#questão de lista
+
 quant=int(input("Digite a quantidade de produtos que foram analisados: "))
 
 defeito=[]
@@ -5,13 +7,10 @@ defeito=[]
 for i in range(quant):
     defeito.append(int(input("Diite o tipo de defeito (1-4): ")))
 
-cont=[]
+cont=[0, 0, 0, 0]
 
 for item in defeito:
     cont[item - 1] += 1
-    if cont>=5:
-        break
-
 
 nome=["Arranhado", "Quebrado", "Não liga", "Sem defeito"]
 

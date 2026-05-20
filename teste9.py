@@ -19,13 +19,22 @@ while True:
             for i, nome in enumerate(nomes): #Usamos enumerate() pra mostrar índice + valor
                 print(f"{i} - {nome}")
     elif opcao==3:
-        indice=int(input("Digite o índice do nome: "))
-        novo_nome=input("Digite seu novo nome")
-        nomes[indice]= novo_nome
+
+        if 0 <= indice < len(nomes):
+            indice=int(input("Digite o índice do nome: "))
+            novo_nome=input("Digite seu novo nome: ")
+            nomes[indice]= novo_nome
+        else:
+            print("Índice inválido!")
 
     elif opcao==4:
-        indice = int(input("Digite o índice que deseja deletar: "))
-        nomes.pop(indice)
+
+        if 0 <= indice < len(nomes):
+            indice = int(input("Digite o índice que deseja deletar: "))
+            nomes.pop(indice)
+        else:
+            print("Índice inválido!")
+            
     elif opcao==5:
         print("Encerrando programa...")
         break
